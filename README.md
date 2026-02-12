@@ -2,12 +2,19 @@
 Juego desarrollado en **BluePanda** y compilado a **Python** utilizando la librería **Pygame**, junto con elementos visuales creados mediante **IA**, recursos gráficos externos y música libre de derechos.
 
 ---
-[<img src="assets/icos/licencia.png" width="150">](LICENSE.md)
+[<img src="assets/icos/license.png" width="150">](LICENSE.md)
 
 ---
 
 ## 📌 Descripción del Proyecto  
 **3 en Raya – Ultimate Edition** es una versión ampliada y visualmente mejorada del clásico juego Tic Tac Toe. Incluye animaciones, tienda interna, sistema de vidas, monedas, sonidos personalizados y una interfaz moderna. El jugador compite contra una IA simple por turnos, acumulando rachas de victorias y gestionando recursos para continuar jugando.
+
+## 📸 Capturas
+<div align="center">
+  <img src="assets/Recursos/Menu.png" width="250" alt="Menú Principal">
+  <img src="assets/Recursos/Game.png" width="250" alt="Partida">
+  <img src="assets/Recursos/Tienda.png" width="250" alt="Tienda">
+</div>
 
 ---
 
