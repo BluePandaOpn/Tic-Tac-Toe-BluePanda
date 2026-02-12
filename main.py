@@ -62,11 +62,14 @@ class Game:
         }
 
         for name, size in scales.items():
-            full_path = os.path.join(path, name)
+            # Normalizamos la ruta para asegurar compatibilidad en GitHub/Linux/Windows
+            safe_name = name.replace("/", os.sep)
+            full_path = os.path.join(path, safe_name)
+            
             if os.path.exists(full_path):
                 img = pygame.image.load(full_path).convert_alpha()
                 # Extraemos solo el nombre del archivo sin extensión ni ruta (ej: "Buttons/play.png" -> "play")
-                key = os.path.splitext(os.path.basename(name))[0]
+                key = os.path.splitext(os.path.basename(safe_name))[0]
                 self.assets[key] = pygame.transform.smoothscale(img, size)
             else:
                 # Si no encuentra la moneda.png, crea un círculo amarillo temporal

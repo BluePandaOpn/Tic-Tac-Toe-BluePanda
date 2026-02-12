@@ -2,7 +2,7 @@
 Juego desarrollado en **BluePanda** y compilado a **Python** utilizando la librería **Pygame**, junto con elementos visuales creados mediante **IA**, recursos gráficos externos y música libre de derechos.
 
 ---
-[<img src="assets/icos/license.png" width="150">](LICENSE.md)
+[<img src="assets/icos/License.png" width="150">](LICENSE.md)
 
 ---
 
